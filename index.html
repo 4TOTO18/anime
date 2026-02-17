@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>anime</title>
+    <link rel="icon" href="assets/icon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop">
+        <!-- Заголовок с имитацией кнопок окна Mac -->
+        <div class="header">
+            <h1>Anime</h1>
+            <div class="window-controls">
+                <span class="close"></span>
+                <span class="minimize"></span>
+                <span class="zoom"></span>
+            </div>
+        </div>
+
+        <!-- Контейнер для плеера VK -->
+        <div id="player-container" class="player-container">
+            <!-- Сюда будет вставлен iframe с видео -->
+        </div>
+
+        <!-- Сетка фильмов. В data-url теперь хранятся ID видео ВКонтакте (формат: oid_id) -->
+        <div class="movie-grid">
+            <div class="movie-card" data-url="-207641791_456239098"> 
+                <div class="movie-poster">🎬</div>
+                <div class="movie-title">Коносуба 1 сезон</div>
+                <button class="play-btn">Смотреть</button>
+            </div>
+            <div class="movie-card" data-url="-185087421_456246058"> 
+                <div class="movie-poster">🎬</div>
+                <div class="movie-title">не дразни меня нагаторо 1 сезон</div>
+                <button class="play-btn">Play</button>
+            </div>
+            <div class="movie-card" data-url="-229142681_456239199"> 
+                <div class="movie-poster">🎬</div>
+                <div class="movie-title">мой братик больше не братик</div>
+                <button class="play-btn">Play</button>
+            </div>
+            <div class="movie-card" data-url="-194175662_456239244"> 
+                <div class="movie-poster">🎬</div>
+                <div class="movie-title">удзаки чан хочет тусоватся 1 сезон</div>
+                <button class="play-btn">Play</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
